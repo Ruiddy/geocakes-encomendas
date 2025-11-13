@@ -1,0 +1,15 @@
+# Dev environment
+pip
+autopep8
+
+# Mouse control
+pyautogui
+
+# Video download
+yt-dlp
+             reportlab
+requests
+reportlab
+pytz
+yagmail
+streamlit
